@@ -7,6 +7,6 @@
     "license": "NYSL",
     "devDependencies": {
       "browser-sync": "^2.12.8",
-      "reveal.js": "^4.0.2"
+      "reveal.js": "^6.0.0"
     }
   }
